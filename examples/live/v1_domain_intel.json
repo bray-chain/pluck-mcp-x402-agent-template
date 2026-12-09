@@ -1,0 +1,26 @@
+{
+  "domain": "plucklive.com",
+  "httpsReachable": true,
+  "httpStatus": 200,
+  "finalUrl": "https://plucklive.com/",
+  "serverHeader": "Vercel",
+  "poweredBy": null,
+  "dnsProvider": "3-get.njalla.fo",
+  "aRecords": [
+    "76.76.21.21"
+  ],
+  "mxRecords": [
+    "mail.plucklive.com"
+  ],
+  "nsRecords": [
+    "3-get.njalla.fo",
+    "1-you.njalla.no",
+    "2-can.njalla.in"
+  ],
+  "hasSpf": false,
+  "spfRecord": null,
+  "hasDmarc": false,
+  "dmarcRecord": null,
+  "securityScore": 50,
+  "latencyMs": 38
+}

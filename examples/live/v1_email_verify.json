@@ -1,0 +1,18 @@
+{
+  "email": "hello@plucklive.com",
+  "validSyntax": true,
+  "deliverableLikely": true,
+  "domain": "plucklive.com",
+  "mxFound": true,
+  "nullMx": false,
+  "mxRecords": [
+    "mail.plucklive.com"
+  ],
+  "disposable": false,
+  "freeProvider": false,
+  "roleAccount": true,
+  "emailProvider": "Custom / Self-Hosted",
+  "score": 90,
+  "verdict": "deliverable_role",
+  "latencyMs": 21
+}

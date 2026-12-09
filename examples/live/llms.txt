@@ -1,0 +1,71 @@
+# Pluck
+
+> Interactive 9:16 AI live-commerce hosts and downloadable voiced TikTok Shop videos built in 60 seconds from any Shopify or public product URL.
+
+## Core Capabilities
+- Paste any Shopify or product URL at https://plucklive.com/studio to scrape verified product specs, prices, and variants.
+- Generate a grounded 24/7 interactive AI host that answers shopper questions in real time with Gemini 3.8 TTS voice replies and automatic close-up inspection cues.
+- Export ready-to-post 9:16 H.264/AAC TikTok MP4 clips with burned captions and spoken voiceover.
+- Embed a lightweight Shadow-DOM live shopping bubble on any store with one script tag (https://plucklive.com/embed.js).
+- Rank upcoming product drops live using Google Jev (gemini-decision-1).
+
+## Pricing
+- Free ($0): 2 live hosts, 25 voice Q&A/mo, Pluck-badged 9:16 video export and embed.
+- Single Drop Pro ($5 one-time, instant guest checkout at https://plucklive.com/api/billing/instant?plan=pass): up to 3 watermark-free 9:16 Pro hosts, clean white-label embed, 100 voice replies.
+- Creator Pack ($19 one-time): up to 8 hosts, clean watermark-free 9:16 video exports, 300 voice replies.
+- Starter ($29/mo): 15 live hosts, 1,500 voice replies/mo, white-label embeds, analytics.
+- Growth ($99/mo): 250 live hosts, 12,000 voice replies/mo, priority voices, API access.
+
+## Agentic APIs: Dual-Rail x402 v2 (Base USDC) & Tempo MPP (OUSD / USDC.e)
+- Agents & Dual-Rail Payment Developer Hub: https://plucklive.com/agents
+- Payment Rails Accepted on All 16 /api/x402/* Endpoints:
+  1. x402 v2 (Base mainnet eip155:8453 USDC via PayAI facilitator https://facilitator.payai.network, headers: PAYMENT-REQUIRED / PAYMENT-SIGNATURE / PAYMENT-RESPONSE)
+  2. Tempo MPP (Tempo mainnet eip155:4217 OUSD & USDC.e, headers: WWW-Authenticate: Payment / Authorization: Payment / Payment-Receipt)
+  3. Pluck Pro API Key (headers: x-pluck-key: plk1... or Authorization: Bearer plk1...; instant $5 pass at https://plucklive.com/api/billing/instant?plan=pass)
+- x402 & MPP Discovery Manifest: https://plucklive.com/.well-known/x402.json (also /.well-known/x402)
+- MCP Discovery Manifests: https://plucklive.com/.well-known/mcp.json and https://plucklive.com/.well-known/mcp/server-card.json
+- Clean URL to Markdown & JSON-LD Extractor ($0.002 USDC / MPP): GET https://plucklive.com/api/x402/url-markdown?url=...
+- Email Syntax, RFC 7505 Null-MX & Deliverability Verifier ($0.002 USDC / MPP): GET https://plucklive.com/api/x402/email-verify?email=...
+- Domain DNS, SPF, DMARC & HTTPS Intelligence ($0.002 USDC / MPP): GET https://plucklive.com/api/x402/domain-intel?domain=...
+- GitHub Repository Metadata & README Extractor ($0.003 USDC / MPP): GET https://plucklive.com/api/x402/github-repo?repo=owner/name
+- Ecommerce Store Tech Stack & Pixel Detector ($0.003 USDC / MPP): GET https://plucklive.com/api/x402/store-tech-stack?url=...
+- Shopper Comment/DM Buying Intent Classifier ($0.003 USDC / MPP): GET or POST https://plucklive.com/api/x402/classify-intent
+- Reddit Thread & Top Comments Extractor ($0.004 USDC / MPP): GET https://plucklive.com/api/x402/reddit-thread?url=...
+- Technical SEO + AI/GEO Readiness Audit ($0.005 USDC / MPP): GET https://plucklive.com/api/x402/seo-meta-audit?url=...
+- Structured Shopify/Store Product Extractor ($0.005 USDC / MPP): GET https://plucklive.com/api/x402/shopify-extract?url=...
+- TikTok Shop Policy Compliance Screener ($0.005 USDC / MPP): GET https://plucklive.com/api/x402/tiktok-compliance?script=...
+- Score 3-Second TikTok Hook ($0.01 USDC / MPP): GET https://plucklive.com/api/x402/score-hook?hook=...&product=...
+- Batch Score Up to 10 TikTok Hooks ($0.02 USDC / MPP): GET or POST https://plucklive.com/api/x402/score-hooks-batch
+- Generate 30s Shot-by-Shot TikTok Script ($0.02 USDC / MPP): GET https://plucklive.com/api/x402/tiktok-script?product=...&audience=...
+- Generate EN/FR Buyer Objection Replies ($0.02 USDC / MPP): GET https://plucklive.com/api/x402/objection-replies?product=...&objection=...
+- Audit Any Product URL for TikTok CRO ($0.03 USDC / MPP): GET https://plucklive.com/api/x402/competitor-audit?url=...
+- Scrape Store URL into Grounded AI Host Pack ($0.05 USDC / MPP): GET https://plucklive.com/api/x402/product-pack?url=...
+- Free Interactive Hook Scorer Web Tool: https://plucklive.com/tools/tiktok-hook-scorer
+- Free Shopify URL to TikTok Shop Script Tool: https://plucklive.com/tools/shopify-to-tiktok-script
+- Free TikTok Shop Profit & Live Host ROI Calculator: https://plucklive.com/tools/tiktok-shop-profit-calculator
+- Free Shopify & Ecommerce Tech Stack Detector: https://plucklive.com/tools/store-tech-detector
+- MCP Server (Streamable HTTP): https://plucklive.com/api/mcp
+- A2A Agent Card: https://plucklive.com/.well-known/agent-card.json
+- OpenAPI Spec: https://plucklive.com/openapi.json
+
+## Supported Verticals
+- Skincare & Serums: https://plucklive.com/for/skincare
+- Supplements & Nutrition: https://plucklive.com/for/supplements
+- Specialty Coffee & Gear: https://plucklive.com/for/coffee
+- Matcha & Ceremonial Tea: https://plucklive.com/for/matcha
+- Beauty & Cosmetics: https://plucklive.com/for/beauty
+- Pet Care & Treats: https://plucklive.com/for/pet-care
+- Kitchenware & Cookware: https://plucklive.com/for/kitchenware
+- Fitness & Recovery Gear: https://plucklive.com/for/fitness-gear
+- Jewelry & Everyday Gold: https://plucklive.com/for/jewelry
+- Fragrance & Candles: https://plucklive.com/for/fragrance
+- Home Gadgets & Tech: https://plucklive.com/for/home-gadgets
+- Apparel & Streetwear: https://plucklive.com/for/apparel
+- Oral Care & Daily Essentials: https://plucklive.com/for/oral-care
+- Pantry & Gourmet Snacks: https://plucklive.com/for/snacks
+- Haircare & Styling Tools: https://plucklive.com/for/haircare
+- Sleep & Wellness Brands: https://plucklive.com/for/wellness
+- Desk & Creator Gear: https://plucklive.com/for/desk-setups
+- Outdoor & Travel Gear: https://plucklive.com/for/outdoor-gear
+- Baby & Parenting Brands: https://plucklive.com/for/baby-gear
+- Bags, Eyewear & Accessories: https://plucklive.com/for/accessories

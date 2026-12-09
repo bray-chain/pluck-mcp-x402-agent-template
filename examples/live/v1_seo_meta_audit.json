@@ -1,0 +1,30 @@
+{
+  "url": "https://plucklive.com/",
+  "seoGeoScore": 68,
+  "grade": "C",
+  "title": {
+    "text": "Pluck | Interactive AI Live Shopping Hosts",
+    "length": 42,
+    "ok": true
+  },
+  "description": {
+    "text": "Pluck turns any product URL into an interactive 9:16 AI host shoppers can question live and buy from in one tap.",
+    "length": 112,
+    "ok": true
+  },
+  "canonical": null,
+  "h1Count": 0,
+  "hasViewport": true,
+  "hasOpenGraph": true,
+  "hasTwitterCard": true,
+  "jsonLdTypes": [],
+  "hasLlmsTxt": true,
+  "robotsTxtFound": true,
+  "aiCrawlersBlocked": [],
+  "fixes": [
+    "Add <link rel=\"canonical\"> to consolidate ranking signals.",
+    "Use exactly one <h1> heading (found 0).",
+    "Add Schema.org JSON-LD (Product, Offer, FAQPage) for AI search citations."
+  ],
+  "latencyMs": 32
+}
