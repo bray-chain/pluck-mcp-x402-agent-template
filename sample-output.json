@@ -1,0 +1,775 @@
+{
+  "generated_at_utc": "2026-12-09T11:19:12.502Z",
+  "base": "https://plucklive.com",
+  "note": "All calls below are free (no key, no wallet, no payment). Paid x402 endpoints were only inspected (402), never settled.",
+  "v1_markdown": {
+    "url": "https://plucklive.com/for/skincare",
+    "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+    "description": "24/7 AI video hosts that answer skincare ingredient questions live. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+    "canonical": "https://plucklive.com/for/skincare",
+    "price": null,
+    "currency": null,
+    "headings": [
+      "# 24/7 AI video hosts that answer skincare ingredient questions live",
+      "## Top shopper questions answered live for Skincare & Serums",
+      "## Explore other ecommerce verticals"
+    ],
+    "markdown": "Pluck for Skincare & Serums \n \n# 24/7 AI video hosts that answer skincare ingredient questions live\n\n \nPaste any Shopify or TikTok Shop product link. Pluck reads your verified specs, voices a 24/7 interactive AI host with Gemini 3.8 TTS, exports a ready-to-post 9:16 TikTok MP4 video, and gives you a one-line store embed. \n\n \n\n Launch Pro Host ($5 once) \n Start Free in Studio \n Watch Live Demo \n \n\n \n\n \n## Top shopper questions answered live for Skincare & Serums\n\n \nEvery reply stays strictly locked to your real price, stock, and product sheet. \n \n\n Show texture on skin \n Safe for sensitive skin? Active percentage? Morning or night routine? \n \n \n\n \n\n \n## Explore other ecommerce verticals\n\n \n Supplements & Nutrition Specialty Coffee & Gear Matcha & Ceremonial Tea Beauty & Cosmetics Pet Care & Treats Kitchenware & Cookware Fitness & Recovery Gear Jewelry & Everyday Gold",
+    "links": [
+      {
+        "text": "Launch Pro Host ($5 once)",
+        "href": "https://plucklive.com/api/billing/instant?plan=pass"
+      },
+      {
+        "text": "Start Free in Studio",
+        "href": "https://plucklive.com/studio"
+      },
+      {
+        "text": "Watch Live Demo",
+        "href": "https://plucklive.com/"
+      },
+      {
+        "text": "Supplements & Nutrition",
+        "href": "https://plucklive.com/for/supplements"
+      },
+      {
+        "text": "Specialty Coffee & Gear",
+        "href": "https://plucklive.com/for/coffee"
+      },
+      {
+        "text": "Matcha & Ceremonial Tea",
+        "href": "https://plucklive.com/for/matcha"
+      },
+      {
+        "text": "Beauty & Cosmetics",
+        "href": "https://plucklive.com/for/beauty"
+      },
+      {
+        "text": "Pet Care & Treats",
+        "href": "https://plucklive.com/for/pet-care"
+      },
+      {
+        "text": "Kitchenware & Cookware",
+        "href": "https://plucklive.com/for/kitchenware"
+      },
+      {
+        "text": "Fitness & Recovery Gear",
+        "href": "https://plucklive.com/for/fitness-gear"
+      },
+      {
+        "text": "Jewelry & Everyday Gold",
+        "href": "https://plucklive.com/for/jewelry"
+      }
+    ],
+    "jsonLdTypes": [
+      "SoftwareApplication",
+      "Offer",
+      "FAQPage",
+      "Question",
+      "Answer"
+    ],
+    "wordCount": 136,
+    "latencyMs": 41
+  },
+  "v1_github": {
+    "repo": "vercel/next.js",
+    "url": "https://github.com/vercel/next.js",
+    "description": "The React Framework",
+    "homepage": "https://nextjs.org",
+    "language": "JavaScript",
+    "license": "MIT",
+    "stars": 144063,
+    "forks": 32690,
+    "openIssues": 4205,
+    "watchers": 1644,
+    "archived": false,
+    "topics": [
+      "blog",
+      "browser",
+      "compiler",
+      "components",
+      "hybrid",
+      "nextjs",
+      "node",
+      "react",
+      "server-rendering",
+      "ssg",
+      "static",
+      "static-site-generator"
+    ],
+    "defaultBranch": "canary",
+    "pushedAt": "2026-12-09T11:18:38Z",
+    "createdAt": "2016-10-05T23:32:51Z",
+    "latestRelease": {
+      "tag": "v16.5.0",
+      "name": "v16.5.0",
+      "publishedAt": "2026-12-02T16:19:47Z",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0"
+    },
+    "readmeExcerpt": "<div align=\"center\"> <a href=\"https://nextjs.org\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_dark_background.png\"> <img alt=\"Next.js logo\" src=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_light_background.png\" height=\"128\"> </picture> </a> <h1>Next.js</h1> <a href=\"https://vercel.com\"><img alt=\"Vercel logo\" src=\"https://img.shields.io/badge/MADE%20BY%20Vercel-000000.svg?style=for-the-badge&logo=Vercel&labelColor=000\"></a> <a href=\"https://www.npmjs.com/package/next\"><img alt=\"NPM version\" src=\"https://img.shields.io/npm/v/next.svg?style=for-the-badge&labelColor=000000\"></a> <a href=\"https://github.com/vercel/next.js/blob/canary/license.md\"><img alt=\"License\" src=\"https://img.shields.io/npm/l/next.svg?style=for-the-badge&labelColor=000000\"></a> <a href=\"https://github.com/vercel/next.js/",
+    "latencyMs": 34
+  },
+  "v1_domain": {
+    "domain": "plucklive.com",
+    "httpsReachable": true,
+    "httpStatus": 200,
+    "finalUrl": "https://plucklive.com/",
+    "serverHeader": "Vercel",
+    "poweredBy": null,
+    "dnsProvider": "1-you.njalla.no",
+    "aRecords": [
+      "76.76.21.21"
+    ],
+    "mxRecords": [
+      "mail.plucklive.com"
+    ],
+    "nsRecords": [
+      "1-you.njalla.no",
+      "3-get.njalla.fo",
+      "2-can.njalla.in"
+    ],
+    "hasSpf": false,
+    "spfRecord": null,
+    "hasDmarc": false,
+    "dmarcRecord": null,
+    "securityScore": 50,
+    "latencyMs": 21
+  },
+  "v1_email": {
+    "email": "hello@plucklive.com",
+    "validSyntax": true,
+    "deliverableLikely": true,
+    "domain": "plucklive.com",
+    "mxFound": true,
+    "nullMx": false,
+    "mxRecords": [
+      "mail.plucklive.com"
+    ],
+    "disposable": false,
+    "freeProvider": false,
+    "roleAccount": true,
+    "emailProvider": "Custom / Self-Hosted",
+    "score": 90,
+    "verdict": "deliverable_role",
+    "latencyMs": 1
+  },
+  "v1_seo": {
+    "url": "https://plucklive.com/",
+    "seoGeoScore": 68,
+    "grade": "C",
+    "title": {
+      "text": "Pluck | Interactive AI Live Shopping Hosts",
+      "length": 42,
+      "ok": true
+    },
+    "description": {
+      "text": "Pluck turns any product URL into an interactive 9:16 AI host shoppers can question live and buy from in one tap.",
+      "length": 112,
+      "ok": true
+    },
+    "canonical": null,
+    "h1Count": 0,
+    "hasViewport": true,
+    "hasOpenGraph": true,
+    "hasTwitterCard": true,
+    "jsonLdTypes": [],
+    "hasLlmsTxt": true,
+    "robotsTxtFound": true,
+    "aiCrawlersBlocked": [],
+    "fixes": [
+      "Add <link rel=\"canonical\"> to consolidate ranking signals.",
+      "Use exactly one <h1> heading (found 0).",
+      "Add Schema.org JSON-LD (Product, Offer, FAQPage) for AI search citations."
+    ],
+    "latencyMs": 30
+  },
+  "v1_score_hook": {
+    "score": 2.31,
+    "verdict": "viral",
+    "probabilities": {
+      "0": 0.015445328058394213,
+      "1": 0.1027737719839785,
+      "2": 0.4343657160903223,
+      "3": 0.44741518386730506
+    },
+    "engine": "gemini-decision-1",
+    "latencyMs": 179
+  },
+  "rest_score_hook": {
+    "score": 2.19,
+    "verdict": "strong",
+    "probabilities": {
+      "0": 0.02224081924563262,
+      "1": 0.1282443903840153,
+      "2": 0.49174044039684073,
+      "3": 0.3577743499735113
+    },
+    "engine": "gemini-decision-1",
+    "latencyMs": 183
+  },
+  "mcp_initialize": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "protocolVersion": "2025-06-18",
+      "capabilities": {
+        "tools": {
+          "listChanged": false
+        }
+      },
+      "serverInfo": {
+        "name": "pluck-mcp",
+        "version": "1.2.0"
+      }
+    }
+  },
+  "mcp_tools": {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "result": {
+      "tools": [
+        {
+          "name": "extract_url_markdown",
+          "description": "Extract clean Markdown, title, headings, price, links, and JSON-LD types from any public URL.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "url"
+            ],
+            "properties": {
+              "url": {
+                "type": "string",
+                "description": "Public HTTPS URL to extract"
+              }
+            }
+          }
+        },
+        {
+          "name": "detect_store_tech_stack",
+          "description": "Detect ecommerce platform (Shopify/WooCommerce/Webflow), payment rails, TikTok/Meta pixels, and apps on any storefront URL.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "url"
+            ],
+            "properties": {
+              "url": {
+                "type": "string",
+                "description": "Public storefront URL"
+              }
+            }
+          }
+        },
+        {
+          "name": "classify_buyer_intent",
+          "description": "Classify a shopper comment or DM into buying intent (ready_to_buy, price_objection, shipping_question, product_doubt, spam) + urgency via Google Jev.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "text"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "description": "Shopper comment or DM (4-800 chars)"
+              },
+              "productTitle": {
+                "type": "string",
+                "description": "Optional product title"
+              }
+            }
+          }
+        },
+        {
+          "name": "audit_seo_geo_meta",
+          "description": "Audit any public URL for Technical SEO + AI/GEO Readiness (0-100 score, JSON-LD, OpenGraph, robots.txt AI crawlers, llms.txt, fixes).",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "url"
+            ],
+            "properties": {
+              "url": {
+                "type": "string",
+                "description": "Public URL to audit"
+              }
+            }
+          }
+        },
+        {
+          "name": "verify_email",
+          "description": "Verify any email address via RFC syntax, live DNS MX lookup, disposable/role checks, and email provider detection.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "email"
+            ],
+            "properties": {
+              "email": {
+                "type": "string",
+                "description": "Email address to verify"
+              }
+            }
+          }
+        },
+        {
+          "name": "inspect_domain_intel",
+          "description": "Inspect any public domain for DNS A/MX/NS, SPF/DMARC email auth, DNS provider, and live HTTPS headers.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "domain"
+            ],
+            "properties": {
+              "domain": {
+                "type": "string",
+                "description": "Public domain name (e.g. shopify.com)"
+              }
+            }
+          }
+        },
+        {
+          "name": "inspect_github_repo",
+          "description": "Fetch public GitHub repository stars, forks, license, topics, latest release, and README excerpt.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "repo"
+            ],
+            "properties": {
+              "repo": {
+                "type": "string",
+                "description": "GitHub owner/repo slug or URL"
+              }
+            }
+          }
+        },
+        {
+          "name": "extract_reddit_thread",
+          "description": "Extract any public Reddit thread post and top 15 comments into clean structured JSON.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "url"
+            ],
+            "properties": {
+              "url": {
+                "type": "string",
+                "description": "Public Reddit /comments/ thread URL"
+              }
+            }
+          }
+        },
+        {
+          "name": "extract_shopify_product",
+          "description": "Extract deterministic structured title, price, currency, variants, stock, images, and facts from any public Shopify or ecommerce product URL.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "url"
+            ],
+            "properties": {
+              "url": {
+                "type": "string",
+                "description": "Public Shopify or ecommerce product URL"
+              }
+            }
+          }
+        },
+        {
+          "name": "check_tiktok_compliance",
+          "description": "Screen a TikTok Shop or UGC script for banned medical, before/after, income, counterfeit, or fake-urgency claims via Google Jev.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "script"
+            ],
+            "properties": {
+              "script": {
+                "type": "string",
+                "description": "TikTok Shop or UGC script text (8-1200 chars)"
+              }
+            }
+          }
+        },
+        {
+          "name": "score_tiktok_hook",
+          "description": "Score a 3-second TikTok Shop opening hook (0-3 retention scale + verdict) via Google Jev.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "hook"
+            ],
+            "properties": {
+              "hook": {
+                "type": "string",
+                "description": "Opening 3-second TikTok hook line"
+              },
+              "productTitle": {
+                "type": "string",
+                "description": "Optional product name"
+              }
+            }
+          }
+        },
+        {
+          "name": "generate_tiktok_script",
+          "description": "Generate 3 viral opening hooks and a timed 30-second shot-by-shot TikTok Shop UGC script.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "product"
+            ],
+            "properties": {
+              "product": {
+                "type": "string",
+                "description": "Product title or short description"
+              },
+              "audience": {
+                "type": "string",
+                "description": "Target buyer persona"
+              },
+              "angle": {
+                "type": "string",
+                "description": "Creative hook angle"
+              }
+            }
+          }
+        },
+        {
+          "name": "generate_objection_replies",
+          "description": "Generate 5 grounded EN+FR live-host and comment buyer objection replies plus camera cue.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "product",
+              "objection"
+            ],
+            "properties": {
+              "product": {
+                "type": "string"
+              },
+              "objection": {
+                "type": "string"
+              },
+              "price": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "audit_product_url",
+          "description": "Scrape any public Shopify or store URL into a TikTok Shop CRO audit, missing trust signals, 5 checkout blockers, and 3 rewritten hooks.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "url"
+            ],
+            "properties": {
+              "url": {
+                "type": "string",
+                "description": "Public Shopify or ecommerce product URL"
+              }
+            }
+          }
+        },
+        {
+          "name": "ask_product_host",
+          "description": "Ask a Pluck AI host any shopper question grounded in verified product facts.",
+          "inputSchema": {
+            "type": "object",
+            "required": [
+              "dropId",
+              "question"
+            ],
+            "properties": {
+              "dropId": {
+                "type": "string"
+              },
+              "question": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "list_live_drops",
+          "description": "List active interactive AI shopping drops on Pluck.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {}
+          }
+        }
+      ]
+    }
+  },
+  "mcp_list_drops": [
+    {
+      "id": "drop-uji-matcha",
+      "slug": "uji-first-harvest-matcha",
+      "title": "Uji Ceremonial Matcha, 40g Tin",
+      "priceUsd": 38,
+      "liveUrl": "https://plucklive.com/p/uji-first-harvest-matcha"
+    },
+    {
+      "id": "drop-solis-mint",
+      "slug": "solis-botanical-mint-paste",
+      "title": "Solis Strong Mint Paste, 85ml",
+      "priceUsd": 16,
+      "liveUrl": "https://plucklive.com/p/solis-botanical-mint-paste"
+    },
+    {
+      "id": "drop-kuro-dripper",
+      "slug": "kuro-obsidian-pour-over",
+      "title": "Kuro Ceramic Dripper, Matte Obsidian",
+      "priceUsd": 54,
+      "liveUrl": "https://plucklive.com/p/kuro-obsidian-pour-over"
+    },
+    {
+      "id": "drop-vela-honey",
+      "slug": "vela-chili-crisp-honey",
+      "title": "Vela Chili Crisp Honey, 210g Jar",
+      "priceUsd": 19,
+      "liveUrl": "https://plucklive.com/p/vela-chili-crisp-honey"
+    }
+  ],
+  "mcp_score_hook": {
+    "score": 2.31,
+    "verdict": "viral",
+    "probabilities": {
+      "0": 0.015445328058394213,
+      "1": 0.1027737719839785,
+      "2": 0.4343657160903223,
+      "3": 0.44741518386730506
+    },
+    "engine": "gemini-decision-1",
+    "latencyMs": 164,
+    "x402Endpoint": "https://plucklive.com/api/x402/score-hook",
+    "proPassUrl": "https://plucklive.com/api/billing/instant?plan=pass"
+  },
+  "mcp_extract_markdown": {
+    "url": "https://plucklive.com/for/skincare",
+    "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+    "description": "24/7 AI video hosts that answer skincare ingredient questions live. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+    "canonical": "https://plucklive.com/for/skincare",
+    "price": null,
+    "currency": null,
+    "headings": [
+      "# 24/7 AI video hosts that answer skincare ingredient questions live",
+      "## Top shopper questions answered live for Skincare & Serums",
+      "## Explore other ecommerce verticals"
+    ],
+    "markdown": "Pluck for Skincare & Serums \n \n# 24/7 AI video hosts that answer skincare ingredient questions live\n\n \nPaste any Shopify or TikTok Shop product link. Pluck reads your verified specs, voices a 24/7 interactive AI host with Gemini 3.8 TTS, exports a ready-to-post 9:16 TikTok MP4 video, and gives you a one-line store embed. \n\n \n\n Launch Pro Host ($5 once) \n Start Free in Studio \n Watch Live Demo \n \n\n \n\n \n## Top shopper questions answered live for Skincare & Serums\n\n \nEvery reply stays strictly locked to your real price, stock, and product sheet. \n \n\n Show texture on skin \n Safe for sensitive skin? Active percentage? Morning or night routine? \n \n \n\n \n\n \n## Explore other ecommerce verticals\n\n \n Supplements & Nutrition Specialty Coffee & Gear Matcha & Ceremonial Tea Beauty & Cosmetics Pet Care & Treats Kitchenware & Cookware Fitness & Recovery Gear Jewelry & Everyday Gold",
+    "links": [
+      {
+        "text": "Launch Pro Host ($5 once)",
+        "href": "https://plucklive.com/api/billing/instant?plan=pass"
+      },
+      {
+        "text": "Start Free in Studio",
+        "href": "https://plucklive.com/studio"
+      },
+      {
+        "text": "Watch Live Demo",
+        "href": "https://plucklive.com/"
+      },
+      {
+        "text": "Supplements & Nutrition",
+        "href": "https://plucklive.com/for/supplements"
+      },
+      {
+        "text": "Specialty Coffee & Gear",
+        "href": "https://plucklive.com/for/coffee"
+      },
+      {
+        "text": "Matcha & Ceremonial Tea",
+        "href": "https://plucklive.com/for/matcha"
+      },
+      {
+        "text": "Beauty & Cosmetics",
+        "href": "https://plucklive.com/for/beauty"
+      },
+      {
+        "text": "Pet Care & Treats",
+        "href": "https://plucklive.com/for/pet-care"
+      },
+      {
+        "text": "Kitchenware & Cookware",
+        "href": "https://plucklive.com/for/kitchenware"
+      },
+      {
+        "text": "Fitness & Recovery Gear",
+        "href": "https://plucklive.com/for/fitness-gear"
+      },
+      {
+        "text": "Jewelry & Everyday Gold",
+        "href": "https://plucklive.com/for/jewelry"
+      }
+    ],
+    "jsonLdTypes": [
+      "SoftwareApplication",
+      "Offer",
+      "FAQPage",
+      "Question",
+      "Answer"
+    ],
+    "wordCount": 136,
+    "latencyMs": 26,
+    "x402Endpoint": "https://plucklive.com/api/x402/url-markdown"
+  },
+  "x402_challenge": {
+    "httpStatus": 402,
+    "x402v2": {
+      "x402Version": 2,
+      "error": "Payment Required via x402 v2 (Base USDC) or pass x-pluck-key header.",
+      "resource": {
+        "url": "https://plucklive.com/api/x402/shopify-extract?url=https%3A%2F%2Fplucklive.com%2Ffor%2Fskincare",
+        "method": "GET",
+        "description": "Deterministic structured Shopify & ecommerce product extractor: price, currency, variants, stock, images, facts ($0.005 Base USDC)",
+        "mimeType": "application/json",
+        "tags": [
+          "Ecommerce",
+          "Shopify",
+          "Scraper",
+          "Data"
+        ],
+        "serviceName": "Pluck"
+      },
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "amount": "5000",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228",
+          "maxTimeoutSeconds": 300,
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ],
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "type": "http",
+              "method": "GET",
+              "queryParams": {
+                "url": "https://plucklive.com/for/skincare"
+              }
+            },
+            "output": {
+              "type": "json",
+              "example": {
+                "sourceUrl": "https://plucklive.com/for/skincare",
+                "title": "Product Title",
+                "brand": "Brand",
+                "priceUsd": 34,
+                "currency": "USD",
+                "variants": [],
+                "facts": [
+                  "Ships in 24h"
+                ]
+              }
+            }
+          },
+          "schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "type": "object",
+            "required": [
+              "input"
+            ],
+            "properties": {
+              "input": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "http"
+                  },
+                  "method": {
+                    "type": "string",
+                    "enum": [
+                      "GET"
+                    ]
+                  },
+                  "queryParams": {
+                    "type": "object",
+                    "properties": {
+                      "url": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "required": [
+                  "type",
+                  "method"
+                ]
+              },
+              "output": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "json"
+                  },
+                  "example": {
+                    "type": "object",
+                    "properties": {
+                      "sourceUrl": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "brand": {
+                        "type": "string"
+                      },
+                      "priceUsd": {
+                        "type": "number"
+                      },
+                      "currency": {
+                        "type": "string"
+                      },
+                      "variants": {
+                        "type": "array"
+                      },
+                      "facts": {
+                        "type": "array"
+                      }
+                    }
+                  }
+                },
+                "required": [
+                  "type"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "mppTempo": [
+      {
+        "amount": "5000",
+        "currency": "0x20c0000000000000000000006a37DA5C996874BE",
+        "methodDetails": {
+          "chainId": 4217
+        },
+        "recipient": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228"
+      },
+      {
+        "amount": "5000",
+        "currency": "0x20C000000000000000000000b9537d11c60E8b50",
+        "methodDetails": {
+          "chainId": 4217
+        },
+        "recipient": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228"
+      }
+    ],
+    "note": "402 = payment challenge only. Nothing was charged; the paid endpoints were inspected, never settled."
+  }
+}
